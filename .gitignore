@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+engines/
+.env
+.env.local
+public/stockfish/
+*.log
